@@ -1,0 +1,186 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #252525;
+    background: #f7f7f5;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+}
+
+header h2 {
+    letter-spacing: 3px;
+    font-weight: 800;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #252525;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #b47b55;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: #eae5df;
+}
+
+.hero h1 {
+    max-width: 850px;
+    margin: 15px auto;
+    font-size: 56px;
+    line-height: 1.15;
+    font-weight: 700;
+}
+
+.hero p {
+    color: #666;
+}
+
+.description {
+    max-width: 550px;
+    margin: 20px auto;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #252525;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background: #b47b55;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    max-width: 900px;
+}
+
+.about img {
+    width: 250px;
+    min-height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about p {
+    max-width: 500px;
+}
+
+.projects {
+    display: flex;
+    gap: 20px;
+}
+
+.project-card {
+    width: 33.33%;
+    padding: 15px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.project-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.project-card h3 {
+    font-size: 20px;
+}
+
+.project-card p {
+    color: #666;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills span {
+    display: inline-block;
+    padding: 12px 22px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: white;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #252525;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .about {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .about img {
+        width: 100%;
+    }
+
+    .projects {
+        flex-direction: column;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+}

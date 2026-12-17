@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Profit Academy — обучение современным IT-технологиям">
+
+    <title>Profit Academy IT-курсы</title>
+
+    <link rel="icon" href="logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preload" as="image" href="images/hero.png">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">
+            <img src="logo.svg" width="38" height="38" alt="">
+            Profit Academy
+        </a>
+
+        <nav>
+            <a href="#home">Главная</a>
+            <a href="#courses">Курсы</a>
+            <a href="#teachers">Преподаватели</a>
+            <a href="#gallery">Галерея</a>
+        </nav>
+
+        <a href="#contacts" class="header-button">Связаться</a>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <h1>Развивай навыки в IT</h1>
+                <p>Изучай программирование, создавай проекты и открывай новые возможности</p>
+                <a href="#courses" class="button">Выбрать курс</a>
+            </div>
+
+            <picture>
+                <img src="images/hero.png" srcset="images/hero.png 600w" sizes="(max-width: 768px) 100vw, 50vw"
+                    width="600" height="400" alt="Обучение программированию" fetchpriority="high">
+            </picture>
+        </section>
+
+        <section class="section" id="courses">
+            <h2>Популярные курсы</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <img src="images/course1.png" srcset="images/course1.png 400w"
+                        sizes="(max-width: 600px) 100vw, 400px" width="400" height="250" alt="Курс HTML и CSS"
+                        loading="lazy">
+                    <h3>HTML и CSS</h3>
+                    <p>Создание и оформление веб-сайтов</p>
+                </article>
+
+                <article class="card">
+                    <img src="images/course2.png" srcset="images/course2.png 400w"
+                        sizes="(max-width: 600px) 100vw, 400px" width="400" height="250" alt="Курс JavaScript"
+                        loading="lazy">
+                    <h3>JavaScript</h3>
+                    <p>Изучение основ веб-программирования</p>
+                </article>
+
+                <article class="card">
+                    <img src="images/course3.png" srcset="images/course3.png 400w"
+                        sizes="(max-width: 600px) 100vw, 400px" width="400" height="250" alt="Курс Python"
+                        loading="lazy">
+                    <h3>Python</h3>
+                    <p>Основы программирования на Python</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="section teachers" id="teachers">
+            <h2>Наши преподаватели</h2>
+
+            <div class="teacher">
+                <img src="images/teacher.png" srcset="images/teacher.png 180w" sizes="180px" width="180" height="180"
+                    alt="Преподаватель академии" loading="lazy">
+
+                <div>
+                    <h3>Александр Иванов</h3>
+                    <p>Преподаватель веб-разработки</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="gallery">
+            <h2>Галерея</h2>
+
+            <div class="gallery">
+                <img src="images/gallery1.png" srcset="images/gallery1.png 400w" sizes="(max-width: 600px) 100vw, 400px"
+                    width="400" height="250" alt="Занятие по программированию" loading="lazy">
+
+                <img src="images/gallery2.png" srcset="images/gallery2.png 400w" sizes="(max-width: 600px) 100vw, 400px"
+                    width="400" height="250" alt="Работа студентов" loading="lazy">
+
+                <img src="images/gallery3.png" srcset="images/gallery3.png 400w" sizes="(max-width: 600px) 100vw, 400px"
+                    width="400" height="250" alt="Учебный процесс" loading="lazy">
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contacts">
+        <div>
+            <h3>Profit Academy</h3>
+            <p>Обучение современным IT-технологиям</p>
+        </div>
+
+        <div>
+            <h3>Контакты</h3>
+            <p>info@profit.kz</p>
+            <p>+7 700 00 00</p>
+        </div>
+
+        <div>
+            <h3>Мы в социальных сетях</h3>
+            <a href="#">Instagram</a>
+            <a href="#">Telegram</a>
+        </div>
+
+        <p class="copyright">© 2026 Profit Academy</p>
+    </footer>
+
+</body>
+
+</html>

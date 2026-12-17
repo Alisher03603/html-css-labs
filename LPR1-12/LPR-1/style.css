@@ -1,0 +1,189 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    background: darkslategray;
+    padding: 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 26px;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: orange;
+}
+.hero {
+    background: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 36px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: orange;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.catalog, .about {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.product-card .price {
+    font-weight: bold;
+    margin-top: auto;
+}
+
+.product-card button {
+    padding: 12px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    background: darkblue;
+}
+
+.about {
+    background: lightgray;
+}
+
+.advantages {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.advantage {
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+/*Подвал*/
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 30px 20px;
+    background: darkslategray;
+    color: white;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+.copyright {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+/*Планшеты*/
+
+@media (min-width: 601px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .advantages {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/*Комп*/
+
+@media (min-width: 1000px) {
+    .products {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/*Телефон*/
+
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+}
